@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 440" role="img" aria-labelledby="title description">
+  <title id="title">Ilustračný portrét trénerky Veroniky</title>
+  <desc id="description">Neutrálny modelový portrét, nie fotografie skutočnej zamestnankyne.</desc>
+  <rect width="360" height="440" fill="#dceefa"/>
+  <circle cx="180" cy="148" r="82" fill="#b8ddf2"/>
+  <path d="M96 440c7-126 39-190 84-190s77 64 84 190" fill="#15304b"/>
+  <circle cx="180" cy="145" r="54" fill="#edc9b8"/>
+  <path d="M118 165c-2-82 28-109 62-109 38 0 66 30 62 112l-24-62c-28 18-57 17-76 1z" fill="#526575"/>
+  <path d="M154 171c15 10 37 10 52 0" fill="none" stroke="#263746" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="158" cy="145" r="5" fill="#263746"/>
+  <circle cx="202" cy="145" r="5" fill="#263746"/>
+  <path d="M140 242c23 23 57 23 80 0" fill="none" stroke="#dceefa" stroke-width="8"/>
+</svg>

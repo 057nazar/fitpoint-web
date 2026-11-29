@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 440" role="img" aria-labelledby="title description">
+  <title id="title">Ilustračný portrét trénera Tomáša</title>
+  <desc id="description">Neutrálny modelový portrét, nie fotografie skutočného zamestnanca.</desc>
+  <rect width="360" height="440" fill="#dceefa"/>
+  <circle cx="180" cy="148" r="82" fill="#b8ddf2"/>
+  <path d="M96 440c7-126 39-190 84-190s77 64 84 190" fill="#15304b"/>
+  <circle cx="180" cy="145" r="54" fill="#f1d5c4"/>
+  <path d="M126 126c8-52 96-63 108 3-25-15-81-18-108-3z" fill="#263746"/>
+  <path d="M154 170c15 12 37 12 52 0" fill="none" stroke="#263746" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="158" cy="145" r="5" fill="#263746"/>
+  <circle cx="202" cy="145" r="5" fill="#263746"/>
+  <path d="M140 242c23 23 57 23 80 0" fill="none" stroke="#dceefa" stroke-width="8"/>
+</svg>

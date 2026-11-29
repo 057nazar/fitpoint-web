@@ -43,11 +43,14 @@
             <p class="eyebrow">Fitness centrum FitPoint</p>
             <h1 id="domov-nadpis">Malé fitness centrum pre každého</h1>
             <p class="hero-intro">
-              FitPoint je lokálne fitness centrum pre ľudí z okolia. Všetky
-              dôležité informácie o službách a možnostiach cvičenia nájdete na
-              jednom mieste.
+              Trénujte v príjemnom a modernom prostredí, ktoré rozumie vašim
+              cieľom aj skúsenostiam. V FitPointe spojíme kvalitné vybavenie,
+              individuálny prístup a jasný plán ďalšieho kroku.
             </p>
-            <a class="button button-primary" href="#sluzby">Chcem začať cvičiť</a>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#kontakt">Chcem začať cvičiť</a>
+              <a class="text-link" href="#cennik">Pozrieť cenník</a>
+            </div>
           </div>
           <figure class="hero-image">
             <img
@@ -61,9 +64,22 @@
       </section>
 
       <section class="section section-muted" aria-labelledby="hodiny-nadpis">
-        <div class="container narrow-content">
-          <h2 id="hodiny-nadpis">Otváracie hodiny</h2>
-          <p class="placeholder">Bude doplnené</p>
+        <div class="container">
+          <div class="hours-layout">
+            <div>
+              <p class="eyebrow">Praktické informácie</p>
+              <h2 id="hodiny-nadpis">Otváracie hodiny</h2>
+              <p class="section-lead">
+                Nájdite si čas, ktorý vám najviac vyhovuje.
+              </p>
+            </div>
+            <dl class="opening-hours">
+              <div><dt>Pondelok – Piatok</dt><dd>06:00 – 22:00</dd></div>
+              <div><dt>Sobota</dt><dd>08:00 – 20:00</dd></div>
+              <div><dt>Nedeľa</dt><dd>08:00 – 20:00</dd></div>
+            </dl>
+          </div>
+          <p class="model-note">Modelový rozvrh pre školský projekt.</p>
         </div>
       </section>
 
@@ -82,7 +98,15 @@
               </div>
               <div>
                 <h3>Fitness zóna</h3>
-                <p class="placeholder">Bude doplnené</p>
+                <p>
+                  Široký výber kardio a silových zariadení vám pomôže
+                  zlepšovať kondíciu aj posilovať celé telo.
+                </p>
+                <ul class="card-list">
+                  <li>Kardio: beh, bicykel a eliptický tréning</li>
+                  <li>Silové stroje a voľné závažia</li>
+                  <li>Priestor na funkčné cvičenie</li>
+                </ul>
               </div>
             </article>
             <article class="card">
@@ -94,7 +118,15 @@
               </div>
               <div>
                 <h3>Osobné tréningy</h3>
-                <p class="placeholder">Bude doplnené</p>
+                <p>
+                  Individuálne vedenie podľa vašej zdravotnej situácie,
+                  skúseností a cieľa. Tréner pomôže aj začiatočníkom.
+                </p>
+                <ul class="card-list">
+                  <li>Vstupné posúdenie pohybu</li>
+                  <li>Osobný tréningový plán</li>
+                  <li>Korekcia techniky a priebežná pomoc</li>
+                </ul>
               </div>
             </article>
             <article class="card">
@@ -108,7 +140,15 @@
               </div>
               <div>
                 <h3>Skupinové cvičenia</h3>
-                <p class="placeholder">Bude doplnené</p>
+                <p>
+                  Trénujte s motivujúcou skupinou. Rozvrh je ukážkový a obsahuje
+                  silový, kondičný a mobilitný tréning.
+                </p>
+                <ul class="card-list">
+                  <li>Pondelok: funkčný tréning, 18:00</li>
+                  <li>Streda: mobilita a strečing, 17:30</li>
+                  <li>Piatok: kondičný kruhový tréning, 18:00</li>
+                </ul>
               </div>
             </article>
           </div>
@@ -121,31 +161,37 @@
             <p class="eyebrow">Prehľad cien</p>
             <h2 id="cennik-nadpis">Cenník</h2>
           </div>
+          <p class="model-note">Modelový cenník pre školský projekt; uvedené ceny nie sú ponukou reálneho centra.</p>
           <div class="pricing-grid" role="list">
             <article class="pricing-card" role="listitem">
               <span class="pricing-label">Vstup</span>
               <h3>Jednorazový vstup</h3>
-              <p class="price-placeholder">Bude doplnené</p>
+              <p class="price"><span>6</span> €</p>
+              <p class="pricing-description">Jednorazový vstup do fitness zóny.</p>
             </article>
             <article class="pricing-card" role="listitem">
               <span class="pricing-label">Permanentka</span>
               <h3>Mesačná permanentka</h3>
-              <p class="price-placeholder">Bude doplnené</p>
+              <p class="price"><span>39</span> €</p>
+              <p class="pricing-description">Mesačné využitie fitness zóny.</p>
             </article>
             <article class="pricing-card" role="listitem">
               <span class="pricing-label">Individuálne</span>
-              <h3>Osobný tréning</h3>
-              <p class="price-placeholder">Bude doplnené</p>
+              <h3>Osobný tréning (60 minút)</h3>
+              <p class="price"><span>25</span> €</p>
+              <p class="pricing-description">Jedno individuálne vedenie počas 60 minút.</p>
             </article>
             <article class="pricing-card" role="listitem">
               <span class="pricing-label">Spoločne</span>
               <h3>Skupinové cvičenia</h3>
-              <p class="price-placeholder">Bude doplnené</p>
+              <p class="price"><span>8</span> €</p>
+              <p class="pricing-description">Účasť na jednom skupinovom cvičení.</p>
             </article>
             <article class="pricing-card" role="listitem">
               <span class="pricing-label">Výhoda</span>
               <h3>Zľava pre študentov</h3>
-              <p class="price-placeholder">Bude doplnené</p>
+              <p class="price"><span>10</span> %</p>
+              <p class="pricing-description">Zľava z mesačnej permanentky pri predložení platného preukazu.</p>
             </article>
           </div>
         </div>
@@ -157,47 +203,59 @@
             <p class="eyebrow">Osobný prístup</p>
             <h2 id="treneri-nadpis">Tréneri</h2>
           </div>
+          <p class="model-note">Fiktívne modelové profily trénerov; fotografie sú ilustračné a nepredstavujú skutočných zamestnancov.</p>
           <div class="trainer-grid">
             <article class="trainer-card">
-              <div class="trainer-image" role="img" aria-label="Neutrálny symbol trénera">
-                <svg viewBox="0 0 180 220" aria-hidden="true">
-                  <circle cx="90" cy="62" r="34"/>
-                  <path d="M32 196c4-58 24-86 58-86s54 28 58 86"/>
-                  <path d="M58 124c8 14 18 21 32 21s24-7 32-21"/>
-                </svg>
-              </div>
+              <img
+                class="trainer-image"
+                src="assets/trainer-tomas.svg"
+                alt="Ilustračný portrét trénera Tomáša"
+                width="360"
+                height="440"
+              >
               <div class="trainer-card-content">
-                <h3>Profil trénera</h3>
+                <p class="trainer-role">Hlavná špecializácia: silový tréning</p>
+                <h3>Tomáš Bartoš</h3>
+                <p class="trainer-bio">
+                  Tomáš pomáha klientom zvládnuť techniku základných cvikov,
+                  budovať silu postupne a dôsledne a vytvoriť plán zodpovedajúci
+                  ich momentálnym skúsenostiam.
+                </p>
                 <dl class="trainer-details">
                   <div>
                     <dt>Špecializácia</dt>
-                    <dd>Bude doplnené</dd>
+                    <dd>Silový tréning a technika cvikov</dd>
                   </div>
                   <div>
                     <dt>Skúsenosti</dt>
-                    <dd>Bude doplnené</dd>
+                    <dd>6 rokov modelových skúseností</dd>
                   </div>
                 </dl>
               </div>
             </article>
             <article class="trainer-card">
-              <div class="trainer-image" role="img" aria-label="Neutrálny symbol trénera">
-                <svg viewBox="0 0 180 220" aria-hidden="true">
-                  <circle cx="90" cy="62" r="34"/>
-                  <path d="M32 196c4-58 24-86 58-86s54 28 58 86"/>
-                  <path d="M58 124c8 14 18 21 32 21s24-7 32-21"/>
-                </svg>
-              </div>
+              <img
+                class="trainer-image"
+                src="assets/trainer-veronika.svg"
+                alt="Ilustračný portrét trénerky Veroniky"
+                width="360"
+                height="440"
+              >
               <div class="trainer-card-content">
-                <h3>Profil trénera</h3>
+                <p class="trainer-role">Hlavná špecializácia: mobilita a kondícia</p>
+                <h3>Veronika Šimková</h3>
+                <p class="trainer-bio">
+                  Veronika pripravuje funkčné a kondičné tréningy, ktoré podporujú
+                  pohyblivosť, stabilitu a pravidelný postup bez zbytočných skokov.
+                </p>
                 <dl class="trainer-details">
                   <div>
                     <dt>Špecializácia</dt>
-                    <dd>Bude doplnené</dd>
+                    <dd>Funkčný tréning, mobilita a kondičná príprava</dd>
                   </div>
                   <div>
                     <dt>Skúsenosti</dt>
-                    <dd>Bude doplnené</dd>
+                    <dd>4 roky modelových skúseností</dd>
                   </div>
                 </dl>
               </div>
@@ -219,15 +277,29 @@
           </div>
           <div class="about-content">
             <p>
-              FitPoint ponúka jednoduché a osobné prostredie. Web má návštevníkom
-              sprostredkovať prehľadné informácie o službách, cenníku, tréneroch
-              a možnostiach cvičenia na jednom mieste.
+              FitPoint je malé lokálne fitness centrum, ktoré vytvára podmienky
+              pre pravidelný pohyb a pokojné napredovanie. Zameriavame sa na
+              jednoduchú orientáciu, dostupnú podporu a individuálny prístup.
             </p>
+            <h3>Naše poslanie a hodnoty</h3>
             <ul class="about-list">
-              <li>Jednoduché a osobné prostredie</li>
-              <li>Prehľadné informácie</li>
-              <li>Individuálnejší prístup k zákazníkom</li>
+              <li>Pomáhať ľuďom budovať zdravé zvyky bez tlaku a zbytočných komplikácií.</li>
+              <li>Vytvárať bezpečné prostredie založené na technike a dôvere.</li>
+              <li>Poskytovať sprievodné služby a zrozumiteľné informácie všetkým úrovniam.</li>
             </ul>
+            <h3>Pre koho je FitPoint vhodný</h3>
+            <p>
+              Centrum je určené študentom, pracujúcim ľuďom aj začiatočníkom,
+              ktorí sa chcú po prestávke opäť vrátiť k pohybu. Začiatočníci
+              získajú jednoduchý úvod, vysvetlenie zariadení a možnosť osobnej
+              pomoci.
+            </p>
+            <h3>Prvá návšteva</h3>
+            <p>
+              Pri prvej návšteve si môžete v pokoji prejsť fitness zónu,
+              oboznámiť sa so základnými pravidlami a dohodnúť ďalší postup
+              podľa svojich možností.
+            </p>
           </div>
         </div>
       </section>
@@ -241,20 +313,109 @@
           <div class="contact-grid">
             <article class="contact-card">
               <h3>Adresa</h3>
-              <p class="placeholder">Bude doplnené</p>
+              <p>Športová 15<br>010 01 Žilina</p>
             </article>
             <article class="contact-card">
               <h3>Telefón</h3>
-              <p class="placeholder">Bude doplnené</p>
+              <p><a href="tel:+421900123456">+421 900 123 456</a></p>
             </article>
             <article class="contact-card">
               <h3>E-mail</h3>
-              <p class="placeholder">Bude doplnené</p>
+              <p><a href="mailto:info@fitpoint.sk">info@fitpoint.sk</a></p>
             </article>
             <article class="contact-card">
               <h3>Otváracie hodiny</h3>
-              <p class="placeholder">Bude doplnené</p>
+              <p>Pondelok – Piatok: 06:00 – 22:00<br>Sobota – Nedeľa: 08:00 – 20:00</p>
             </article>
+          </div>
+          <p class="model-note">Všetky kontaktné údaje sú fiktívne a slúžia iba pre školský projekt.</p>
+
+          <div class="contact-layout">
+            <section class="contact-form-panel" aria-labelledby="formular-nadpis">
+              <h3 id="formular-nadpis">Napíšte nám</h3>
+              <p class="form-intro">
+                Tento formulár slúži iba ako ukážka pre školský projekt.
+              </p>
+              <form id="kontaktny-formular" novalidate>
+                <div class="form-field">
+                  <label for="meno">Meno <span aria-hidden="true">*</span></label>
+                  <input
+                    id="meno"
+                    name="meno"
+                    type="text"
+                    autocomplete="name"
+                    aria-describedby="meno-chyba"
+                    required
+                  >
+                  <p class="field-error" id="meno-chyba" aria-live="polite"></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="email">E-mail <span aria-hidden="true">*</span></label>
+                  <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    aria-describedby="email-chyba"
+                    required
+                  >
+                  <p class="field-error" id="email-chyba" aria-live="polite"></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="predmet">Predmet <span aria-hidden="true">*</span></label>
+                  <input
+                    id="predmet"
+                    name="predmet"
+                    type="text"
+                    aria-describedby="predmet-chyba"
+                    required
+                  >
+                  <p class="field-error" id="predmet-chyba" aria-live="polite"></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="sprava">Správa <span aria-hidden="true">*</span></label>
+                  <textarea
+                    id="sprava"
+                    name="sprava"
+                    rows="5"
+                    aria-describedby="sprava-chyba"
+                    required
+                  ></textarea>
+                  <p class="field-error" id="sprava-chyba" aria-live="polite"></p>
+                </div>
+
+                <button class="button button-primary" type="submit">Odoslať</button>
+                <p class="form-success" id="formular-potvrdenie" role="status" hidden>
+                  Ďakujeme. Ide o ukážkový školský formulár — vaša správa sa reálne neodoslala na server.
+                </p>
+              </form>
+            </section>
+
+            <aside class="map-card" aria-labelledby="mapa-nadpis">
+              <h3 id="mapa-nadpis">Miesto FitPointu</h3>
+              <div class="illustrated-map" role="img" aria-label="Ilustračná mapa fiktívneho miesta na Športovej ulici">
+                <svg viewBox="0 0 720 420" aria-hidden="true">
+                  <rect width="720" height="420" fill="#edf6fb"/>
+                  <path d="M0 92C150 62 260 122 720 58" fill="none" stroke="#ffffff" stroke-width="44"/>
+                  <path d="M96 0c62 92 46 170 84 420" fill="none" stroke="#ffffff" stroke-width="36"/>
+                  <path d="M520 0c-40 118-22 235 44 420" fill="none" stroke="#ffffff" stroke-width="36"/>
+                  <path d="M0 316c174-40 366 28 720-22" fill="none" stroke="#b8ddf2" stroke-width="26"/>
+                  <rect x="260" y="145" width="200" height="118" rx="10" fill="#ffffff" stroke="#d6e0e8"/>
+                  <rect x="286" y="171" width="148" height="66" rx="5" fill="#dceefa"/>
+                  <circle cx="360" cy="204" r="34" fill="#15304b"/>
+                  <path d="M360 180c-14 0-24 10-24 23 0 19 24 42 24 42s24-23 24-42c0-13-10-23-24-23z" fill="#ffffff"/>
+                  <circle cx="360" cy="203" r="8" fill="#15304b"/>
+                  <text x="360" y="291" fill="#15304b" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">FitPoint</text>
+                </svg>
+              </div>
+              <p class="map-address"><strong>Športová 15, Žilina</strong></p>
+              <p class="map-disclaimer">
+                Fiktívna poloha iba pre školský projekt. Mapa nie je určená na navigáciu.
+              </p>
+            </aside>
           </div>
         </div>
       </section>
@@ -263,7 +424,7 @@
     <footer class="site-footer">
       <div class="container footer-content">
         <a class="logo logo-footer" href="#domov">FitPoint</a>
-        <p>Fitness centrum FitPoint</p>
+        <p>Fiktívny modelový web pre školský projekt.</p>
       </div>
     </footer>
   </body>
