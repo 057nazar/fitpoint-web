@@ -114,19 +114,24 @@ goalSelect?.addEventListener('change', updateGoal);
 
 // Contact form prepares an email; it does not pretend to submit to a server.
 const contactForm = document.querySelector('#contact-form');
-const contactEmail = document.querySelector('#contact-email');
-if (contactEmail) {
-  const updateEmailValidityMessage = () => {
-    contactEmail.setCustomValidity('');
-    if (contactEmail.validity.valueMissing) {
-      contactEmail.setCustomValidity('Vyplňte, prosím, svoju e-mailovú adresu.');
-    } else if (contactEmail.validity.typeMismatch) {
-      contactEmail.setCustomValidity('Zadajte platnú e-mailovú adresu. Adresa musí obsahovať znak @.');
+const requiredFieldMessages = {
+  'contact-name': 'Vyplňte, prosím, svoje meno.',
+  'contact-email': 'Vyplňte, prosím, svoju e-mailovú adresu.',
+  'contact-message': 'Napíšte, prosím, svoju správu.'
+};
+contactForm?.querySelectorAll('[required]').forEach(field => {
+  const updateValidityMessage = () => {
+    field.setCustomValidity('');
+    if (field.validity.valueMissing) {
+      field.setCustomValidity(requiredFieldMessages[field.id] || 'Vyplňte, prosím, toto pole.');
+    } else if (field.type === 'email' && field.validity.typeMismatch) {
+      field.setCustomValidity('Zadajte platnú e-mailovú adresu. Adresa musí obsahovať znak @.');
     }
   };
-  contactEmail.addEventListener('input', updateEmailValidityMessage);
-  updateEmailValidityMessage();
-}
+  field.addEventListener('input', updateValidityMessage);
+  field.addEventListener('change', updateValidityMessage);
+  updateValidityMessage();
+});
 contactForm?.addEventListener('submit', event => {
   event.preventDefault();
   if (!contactForm.reportValidity()) return;
