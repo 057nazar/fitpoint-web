@@ -114,6 +114,19 @@ goalSelect?.addEventListener('change', updateGoal);
 
 // Contact form prepares an email; it does not pretend to submit to a server.
 const contactForm = document.querySelector('#contact-form');
+const contactEmail = document.querySelector('#contact-email');
+if (contactEmail) {
+  const updateEmailValidityMessage = () => {
+    contactEmail.setCustomValidity('');
+    if (contactEmail.validity.valueMissing) {
+      contactEmail.setCustomValidity('Vyplňte, prosím, svoju e-mailovú adresu.');
+    } else if (contactEmail.validity.typeMismatch) {
+      contactEmail.setCustomValidity('Zadajte platnú e-mailovú adresu. Adresa musí obsahovať znak @.');
+    }
+  };
+  contactEmail.addEventListener('input', updateEmailValidityMessage);
+  updateEmailValidityMessage();
+}
 contactForm?.addEventListener('submit', event => {
   event.preventDefault();
   if (!contactForm.reportValidity()) return;
